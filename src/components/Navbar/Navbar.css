@@ -1,0 +1,12 @@
+.navbar
+{
+    padding: 10px 15px;
+}
+
+
+.cart-btn
+{
+    padding: 4px 12px;
+    background-color: tomato;
+    border-radius: 25px;
+}
